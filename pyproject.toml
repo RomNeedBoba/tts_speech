@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "khmer_tn"
+version = "0.1.0"
+description = "Rule-based Khmer Text Normalizer for TTS"
+dependencies = [
+    "regex",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["khmer_tn*"]

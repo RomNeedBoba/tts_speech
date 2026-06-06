@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+dataset/
+data/
+models/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
